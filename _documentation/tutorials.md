@@ -22,15 +22,21 @@ tutorials:
     summary: "Interactive way to learn different aspects of the EIC/ePIC software"
     image: "/assets/images/tutorials/scavenger-hunt.png"
 
-  - title: "Track-cluster matching"
-    url: "https://eic.github.io/tutorial-track-cluster-matching"
-    summary: "How to match tracks and calorimeter clusters with PODIO"
-    image: "/assets/images/tutorials/tutorial-track-cluster-matching.png"
+  - title: "File Access with Rucio"
+    url: "https://eic.github.io/tutorial-file-access"
+    summary: "How to get a specific dataset from centrally produced Simulation campaign files using Rucio "
+    image: "/assets/images/tutorials/tutorial-file-access.png"
+    resources:
+      - url: "https://youtu.be/BTQMQhtSnWc"
+        kind: "youtube"
 
-  - title: "AI and MCP"
-    url: "https://eic.github.io/tutorial-mcp"
-    summary: "How to use AI/LLMs and MCP servers for physics analysis"
-    image: "/assets/images/tutorials/tutorial-mcp.png"
+  - title: "Understanding Simulation output"
+    url: "https://eic.github.io/tutorial-understanding-sim-output"
+    summary: "DD4hep simulation and reconstruction workflow in Jupyter notebook"
+    image: "/assets/images/tutorials/tutorial-understanding-sim-output.png"
+    resources:
+      - url: "https://youtu.be/ENx4J47ij9Y"
+        kind: "youtube"
 
   - title: "Analysis and simulation output"
     url: "https://eic.github.io/tutorial-analysis"
@@ -42,36 +48,6 @@ tutorials:
         kind: "youtube"
       - label: "2"
         url: "https://youtu.be/oI8i5PctZX4"
-        kind: "youtube"
-
-  - title: "File Access with Rucio"
-    url: "https://eic.github.io/tutorial-file-access"
-    summary: "How to get a specific dataset from centrally produced Simulation campaign files using Rucio "
-    image: "/assets/images/tutorials/tutorial-file-access.png"
-    resources:
-      - url: "https://youtu.be/BTQMQhtSnWc"
-        kind: "youtube"
-    
-
-  - title: "Simulating detectors"
-    url: "https://eic.github.io/tutorial-geometry-development-using-dd4hep/"
-    summary: "DD4hep for modifying and viewing detector<br> usage of detector .xml design"
-    image: "/assets/images/tutorials/tutorial-geometry.png"
-    resources:
-      - url: "https://youtu.be/k9Egs602GuM"
-        kind: "youtube"
-
-  - title: "Simulating detectors (extra): Modifying geometry"
-    url: "https://eic.github.io/tutorial-modifying-geometry-digitization-etc"
-    summary: "Building ePIC package within dRICH Tutorial Series"
-    image: "/assets/images/tutorials/ModGeoTutSS.png"
-
-  - title: "Understanding Simulation output"
-    url: "https://eic.github.io/tutorial-understanding-sim-output"
-    summary: "DD4hep simulation and reconstruction workflow in Jupyter notebook"
-    image: "/assets/images/tutorials/tutorial-understanding-sim-output.png"
-    resources:
-      - url: "https://youtu.be/ENx4J47ij9Y"
         kind: "youtube"
 
   - title: "Getting started with physics analysis"
@@ -88,6 +64,53 @@ tutorials:
     image: "/assets/images/tutorials/tutorial-kinematics.png"
     resources:
       - url: "https://youtu.be/gdU5MXGy9xg"
+        kind: "youtube"
+
+  - title: "Analysis bootcamp"
+    url: "https://github.com/eic/python-analysis-bootcamp"
+    summary: "Jupyter notebooks on <br> Accessing Truth Information <br> Determining x and Q2  <br> Comparing measured and true x and Q2"
+    image: "/assets/images/tutorials/tutorial-python-analysis-bootcamp.png"
+
+  - title: "Track-cluster matching"
+    url: "https://eic.github.io/tutorial-track-cluster-matching"
+    summary: "How to match tracks and calorimeter clusters with PODIO"
+    image: "/assets/images/tutorials/tutorial-track-cluster-matching.png"
+
+  - title: "Simulations with npsim and geant4"
+    url: "https://eic.github.io/tutorial-simulations-using-npsim-and-geant4/"
+    summary: "Single Particle Simulations with ddsim and npsim, steering file"
+    image: "/assets/images/tutorials/tutorial-geant4-npsim.png"
+    resources:
+      - label: "1"
+        url: "https://www.youtube.com/watch?v=QjjD1_wjLIw"
+        kind: "youtube"
+      - label: "2"
+        url: "https://www.youtube.com/watch?v=WqSQ4m_esUw"
+        kind: "youtube"
+
+  - title: "Simulating detectors"
+    url: "https://eic.github.io/tutorial-geometry-development-using-dd4hep/"
+    summary: "DD4hep for modifying and viewing detector<br> usage of detector .xml design"
+    image: "/assets/images/tutorials/tutorial-geometry.png"
+    resources:
+      - url: "https://youtu.be/k9Egs602GuM"
+        kind: "youtube"
+
+  - title: "Simulating detectors (extra): Modifying geometry"
+    url: "https://eic.github.io/tutorial-modifying-geometry-digitization-etc"
+    summary: "Building ePIC package within dRICH Tutorial Series"
+    image: "/assets/images/tutorials/ModGeoTutSS.png"
+
+  - title: "Reconstruction framework"
+    url: "https://eic.github.io/tutorial-jana2/"
+    summary: "eicrecon in a nutshell. <br> JANA2 framework , Plugins, Factories, and Algorithms"
+    image: "/assets/images/tutorials/tutorial-jana2.png"
+    resources:
+      - label: "1"
+        url: "https://www.youtube.com/watch?v=Ly2Zh1AGUEc"
+        kind: "youtube"
+      - label: "2"
+        url: "https://youtu.be/9blKFZS-qMk"
         kind: "youtube"
 
   - title: "Reconstruction algorithms in JANA2"
@@ -107,34 +130,10 @@ tutorials:
     summary: "Continuous Integration (CI) benchmarks for physics and detector automation <br> Snakemake workflow"
     image: "/assets/images/tutorials/tutorial-benchmarks.png"
 
-  - title: "Simulations with npsim and geant4"
-    url: "https://eic.github.io/tutorial-simulations-using-npsim-and-geant4/"
-    summary: "Single Particle Simulations with ddsim and npsim, steering file"
-    image: "/assets/images/tutorials/tutorial-geant4-npsim.png"
-    resources:
-      - label: "1"
-        url: "https://www.youtube.com/watch?v=QjjD1_wjLIw"
-        kind: "youtube"
-      - label: "2"
-        url: "https://www.youtube.com/watch?v=WqSQ4m_esUw"
-        kind: "youtube"
-
-  - title: "Reconstruction framework"
-    url: "https://eic.github.io/tutorial-jana2/"
-    summary: "eicrecon in a nutshell. <br> JANA2 framework , Plugins, Factories, and Algorithms"
-    image: "/assets/images/tutorials/tutorial-jana2.png"
-    resources:
-      - label: "1"
-        url: "https://www.youtube.com/watch?v=Ly2Zh1AGUEc"
-        kind: "youtube"
-      - label: "2"
-        url: "https://youtu.be/9blKFZS-qMk"
-        kind: "youtube"
-
-  - title: "Analysis bootcamp"
-    url: "https://github.com/eic/python-analysis-bootcamp"
-    summary: "Jupyter notebooks on <br> Accessing Truth Information <br> Determining x and Q2  <br> Comparing measured and true x and Q2"
-    image: "/assets/images/tutorials/tutorial-python-analysis-bootcamp.png"
+  - title: "AI and MCP"
+    url: "https://eic.github.io/tutorial-mcp"
+    summary: "How to use AI/LLMs and MCP servers for physics analysis"
+    image: "/assets/images/tutorials/tutorial-mcp.png"
 ---
 
 <div class="tutorials-landing">
